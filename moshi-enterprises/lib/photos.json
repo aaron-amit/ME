@@ -1,0 +1,62 @@
+{
+ "apartment-facade-grid": {
+  "w": 1920,
+  "h": 1212,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAwCdASoUAA0APu1kqU4ppaOiMAgBMB2JZwAAg5y6C8AA/CYEFj5YDbZShafXB0xJkcCwOS32veH+opDgmcPcUru1gu2T7KTueNrlS7I5eTTj4ZztOGwjLQ9rXumkg+Ab+QAA"
+ },
+ "balconies-bird-netting": {
+  "w": 1920,
+  "h": 1477,
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JaQAAXxu5KTl6FUH8xXQ9gAAA/aN61BkzcHh6R1RsW9SNQV/dh07cztnZFWPj92JyUbFFSS6DHpizJKnwt7UFJXOw//07nuGtz6l71ib5lfCGG8QkcMChwAA="
+ },
+ "balcony-net-view": {
+  "w": 1920,
+  "h": 1399,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQCw7A3PnaGDsQRFAAD+521PDXlo8z5PfQv/skLndtBqrRcskUxdGGxHKwdeAZuH5f0ia4CEgJOmHAAAAA=="
+ },
+ "bird-stopped-by-net": {
+  "w": 1920,
+  "h": 1440,
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUI4ABP5MlyYvaNzCXAAA+3MpJMFeLr974lrsYLxTIpP7dsXk8bBX/TKC78EdKqKaLfn39ezLqvJHMFf/3YcRXP4vL7uxYyeT/ZcnkUP1myzLpuYAAAA="
+ },
+ "highrise-towers": {
+  "w": 1920,
+  "h": 1280,
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOiP/wFYrV3ANIBeAD93+WogTRSPMKtT8hVqItxz+oRXDu+r9mxQ/5ToGQdHCLO8AGgeyzfDnfXuPO+i/nl18741a0g9TXob75lAAA="
+ },
+ "invisible-grill-view": {
+  "w": 1280,
+  "h": 1280,
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoUABQAPu1mq06ppaOiKA1RMB2JZQC+SYxEd9TAbUYPSFNdBi0JnR22YV+1R+kUEAD3pfP9kJJqzFtCU2BBFcRWvSCJndZi+6V9I/fktCc3r1pPT1xDD212MTqBKTLMQ+yI7MW6ctKgJyPMtaRMFgWK41y4W9uKQqZWibuh36H2uAwTKJ+ejJoRhxuzFiUw5wxtAVoOAAA="
+ },
+ "invisible-grill-windows": {
+  "w": 1200,
+  "h": 1600,
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASoUABsAPu1iqE2ppaOiMAgBMB2JQBgFA9Wv+p6Zaf8QQZPrJHDsYAcS4qAA/j/cxxhlfgCDX3h4YQ8ZPSG844MzVBQtle5WjMlBNaoNV9+57gejiwStvMn/p9S58TATqR8l8L56c4DenQrw+Tb8dXGTGZnxf0+K+AS32b4sh9TVx7vJU6j8kEFY0xiJgcrfn6dSktMUpJXatW0fCFMD0a1HRwZuWHqa4pYdwW51rfa+wi2YAAA="
+ },
+ "kakinada-satellite": {
+  "w": 1920,
+  "h": 1272,
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAwCdASoUAA0APu1iqk2ppaQiMAgBMB2JYgDA3AtPDoPnoAD+ufKzhHH8v7RPNzO14G//LLafMjEBok6ynbehe8O/Vr2JTTgRDIhIERM6aJjGNebnMAAA"
+ },
+ "pigeon-on-ledge": {
+  "w": 1920,
+  "h": 1300,
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoUAA4APu1iqU2ppaOiMAgBMB2JZQC+SCG8nFpXY8ck+2vsCSAA/eM2VNTfUmpcNEeQCFkhgjPA8/Y44FMmJb6TwI6m+NeVufbt6u6nKtPNz2AqfKEY4wFhVAOrCT2YxE3VSAAA"
+ },
+ "pigeons-flying-apartments": {
+  "w": 1920,
+  "h": 1280,
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZACdIIjCc8yNVYI0jgW8AMstb50ThMpFWopc3mMxpOMulBvBN6Q8lSmH7xpcSIBbakp0yKLV3zj5nhTj/tXChUd5Um+hDiN7Y+RQZ/nSpFgrdur7w/S5/5+FG7ug8W2WrRJrgjFVTs/+KjqM2VgAAAA="
+ },
+ "tower-ac-units": {
+  "w": 1920,
+  "h": 2560,
+  "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBQCdASoUABsAPu1mrE+ppSQiMBgIATAdiUAXugGeas6yw+44k8ozgmEZ9tX3f9MGfPBQtAD+6xMQR2PfSEe1CmmL/4rn+nadopJJLTFLYppT3VnNhEh/NewY1GVetEhH239viVdAIh7nAuFCnA1eYNBR4Fp5vN7GVocSgg8bpdMytfPuCNTIOvRyCSmQTBU3Hk6o1JZ0U+o9HwKmqb3UioUA7xMQFuNZeM6BHu3LhOkn7dBxnneJx3sfTJx8IbERNZ/dNZ4TrCPw2eBAAA=="
+ },
+ "window-sill-droppings": {
+  "w": 1920,
+  "h": 1280,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAAMCTVzR7IAPeGgqDTT23iDMz0BR37jC/RZwEkhjkVCknSsrULF3tSB58Q5izkktUyIeURRwbKfQpQAA=="
+ }
+}
